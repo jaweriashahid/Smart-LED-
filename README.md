@@ -50,17 +50,16 @@ The system is implemented on a **miniature city/road model** for clear visualiza
 
 ---
 
+## Circuit overview diagram
+
+<img width="1042" height="429" alt="image" src="https://github.com/user-attachments/assets/59fd4619-0bdc-40cd-a5da-f81eaecf9664" />
+---
+
 ## 📷 Project Demonstration
 
 <img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/234e8c1f-bdb3-4e4c-8d4f-c27890a3d593" />
 
-
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/13c90a35-8630-4f96-a8ad-915119591b01" />
-
-
-
 ---
-
 ## 🚀 Applications
 
 - Smart city infrastructure  
